@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "437312178205",
+    "project_id": "glareshield-4c600",
+    "storage_bucket": "glareshield-4c600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437312178205:android:8e32027e2caee3c333def4",
+        "android_client_info": {
+          "package_name": "com.example.glareshield"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "437312178205-m83krib4evsgp5lhgt5ng90f26fin24a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1fYQeTHkKvZHVw0J6GT3Fe2s7vpQ71vU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "437312178205-m83krib4evsgp5lhgt5ng90f26fin24a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
